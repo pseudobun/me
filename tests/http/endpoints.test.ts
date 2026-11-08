@@ -211,8 +211,14 @@ describe('acceptmarkdown.com compliance', () => {
   it('does not negotiate RSC requests', async () => {
     const response = await get('/en/', { accept: 'text/x-component', rsc: '1' });
 
-    expect(response.status).toBe(200);
-    expect(response.headers.get('content-type')).not.toContain('text/markdown');
+    // Next 16.4+ bounces an RSC request without its `_rsc` cache-busting hash
+    // back to `?_rsc`; either way it must never be answered as markdown.
+    if (response.status === 307) {
+      expect(response.headers.get('location')).toContain('_rsc');
+    } else {
+      expect(response.status).toBe(200);
+    }
+    expect(response.headers.get('content-type') ?? '').not.toContain('text/markdown');
   });
 
   it('markdown mirrors the HTML page rather than 404ing', async () => {
