@@ -63,6 +63,12 @@
       "lutra-id": {
         "description": "LutraID is a compliant platform for issuing and verifying digital documents. It brings together issuer and verifier workflows, wallet-facing credential issuance, and standards-based verification flows for modern digital identity systems."
       },
+      "hop": {
+        "description": "A tiny native macOS launcher in pure Swift and AppKit: ~3 MB binary, ~40 MB RAM, no idle CPU. App search with frecency ranking, inline answers for math, units, currencies, time zones and dates, clipboard history, snippets, Spotlight-backed file search, Markdown notes over an Obsidian vault, KeePassXC, WireGuard toggles and drag-and-drop shelves, plus a CLI so scripts and agents can drive it."
+      },
+      "paw": {
+        "description": "A tiling window manager for macOS with stacks you can see. bsp, columns, master and stack layouts, virtual workspaces that replace Spaces, per-display presets, key bindings and a status bar in one native Swift app, with no yabai, skhd or SIP changes. Stack indicators show every window in a stack, and a CLI exposes workspaces and windows as JSON for scripts and agents."
+      },
       "polycat": {
         "description": "A private trading bot monorepo. Started as Polyarb — a Polymarket weather bot with a realtime dashboard for markets, orders, balances, and weather overlays — then pivoted into polycat: a cross-platform Kalshi ↔ Polymarket arbitrage bot targeting 15-minute BTC/ETH crypto markets, with a Rust arb runtime, Next.js dashboard, and TUI for positions, orders, and live activity."
       },

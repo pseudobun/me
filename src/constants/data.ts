@@ -4,10 +4,12 @@ import coworkmaribor from '@/project-screenshots/cwmb-booking.png';
 import eductxv1 from '@/project-screenshots/eductxv1.png';
 import eductxv2 from '@/project-screenshots/eductxv2.png';
 import endorsedotfun from '@/project-screenshots/endorsedotfun.png';
+import hop from '@/project-screenshots/hop.png';
 import lutraId from '@/project-screenshots/lutra-id.png';
 import lutradashboard from '@/project-screenshots/lutradashboard.png';
 import masca from '@/project-screenshots/masca.png';
 import moodleEductx from '@/project-screenshots/moodle-eductx.png';
+import paw from '@/project-screenshots/paw.png';
 import pikvmarr from '@/project-screenshots/pikvmarr.png';
 import polycat from '@/project-screenshots/polycat.png';
 import repnet from '@/project-screenshots/repnet.png';
@@ -87,6 +89,32 @@ export const PROJECTS: Project[] = [
     org: 'Lutra Labs',
     orgUrl: 'https://lutralabs.io',
     tags: ['Digital identity', 'OID4VCI', 'Verification', 'mDoc'],
+  },
+  {
+    id: 'hop',
+    title: 'hop',
+    description:
+      'A tiny native macOS launcher in pure Swift and AppKit: ~3 MB binary, ~40 MB RAM, no idle CPU. App search with frecency ranking, inline answers for math, units, currencies, time zones and dates, clipboard history, snippets, Spotlight-backed file search, Markdown notes over an Obsidian vault, KeePassXC, WireGuard toggles and drag-and-drop shelves, plus a CLI so scripts and agents can drive it.',
+    github: 'https://github.com/pseudobun/hop',
+    githubRepo: 'pseudobun/hop',
+    image: hop,
+    highlight: false,
+    org: 'Personal',
+    orgUrl: 'https://pseudobun.dev',
+    tags: ['macOS', 'Swift', 'AppKit', 'Launcher', 'CLI'],
+  },
+  {
+    id: 'paw',
+    title: 'paw',
+    description:
+      'A tiling window manager for macOS with stacks you can see. bsp, columns, master and stack layouts, virtual workspaces that replace Spaces, per-display presets, key bindings and a status bar in one native Swift app, with no yabai, skhd or SIP changes. Stack indicators show every window in a stack, and a CLI exposes workspaces and windows as JSON for scripts and agents.',
+    github: 'https://github.com/pseudobun/paw',
+    githubRepo: 'pseudobun/paw',
+    image: paw,
+    highlight: false,
+    org: 'Personal',
+    orgUrl: 'https://pseudobun.dev',
+    tags: ['macOS', 'Swift', 'Window manager', 'Tiling', 'CLI'],
   },
   {
     id: 'polycat',

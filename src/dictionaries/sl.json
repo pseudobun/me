@@ -63,6 +63,12 @@
       "lutra-id": {
         "description": "LutraID je skladna platforma za izdajanje in preverjanje digitalnih dokumentov. Združuje poteke dela za izdajatelje in verifierje, izdajo poverilnic za denarnice ter standardizirane verifikacijske tokove za sodobne sisteme digitalne identitete."
       },
+      "hop": {
+        "description": "Majhen nativen zaganjalnik za macOS v čistem Swiftu in AppKitu: ~3 MB binarka, ~40 MB RAM-a, brez porabe CPU v mirovanju. Iskanje aplikacij z rangiranjem po pogostosti, takojšnji odgovori za računanje, enote, valute, časovne pasove in datume, zgodovina odložišča, snippeti, iskanje datotek prek Spotlighta, Markdown zapiski nad Obsidian trezorjem, KeePassXC, preklapljanje WireGuard tunelov in police za povleci-in-spusti, poleg tega pa CLI, prek katerega ga upravljajo skripte in agenti."
+      },
+      "paw": {
+        "description": "Tiling upravljalnik oken za macOS s skladi, ki jih vidiš. Postavitve bsp, columns, master in stack, virtualni delovni prostori namesto Spaces, prednastavitve za posamezne zaslone, bližnjice in statusna vrstica v eni nativni Swift aplikaciji, brez yabaia, skhd-ja ali sprememb SIP. Indikatorji skladov pokažejo vsako okno v skladu, CLI pa izpostavi delovne prostore in okna kot JSON za skripte in agente."
+      },
       "polycat": {
         "description": "Zaseben monorepo za trgovalnega bota. Začel se je kot Polyarb — vremenski bot za Polymarket z nadzorno ploščo v realnem času za trge, naročila, stanja in vremenske napovedi — nato pa se preoblikoval v polycat: med-platformnega arbitražnega bota za Kalshi ↔ Polymarket, ki cilja na 15-minutne BTC/ETH kripto trge, s pogonom v Rustu, Next.js nadzorno ploščo in TUI za pozicije, naročila in aktivnost v živo."
       },
