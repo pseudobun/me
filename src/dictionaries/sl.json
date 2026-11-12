@@ -69,6 +69,9 @@
       "paw": {
         "description": "Tiling upravljalnik oken za macOS s skladi, ki jih vidiš. Postavitve bsp, columns, master in stack, virtualni delovni prostori namesto Spaces, prednastavitve za posamezne zaslone, bližnjice in statusna vrstica v eni nativni Swift aplikaciji, brez yabaia, skhd-ja ali sprememb SIP. Indikatorji skladov pokažejo vsako okno v skladu, CLI pa izpostavi delovne prostore in okna kot JSON za skripte in agente."
       },
+      "tip": {
+        "description": "Hitra nativna menijska vrstica za macOS iz zaobljenih otokov: paw delovni prostori, trenutno predvajanje, omrežje, CPU, baterija, trgi in ura na vrhu vsakega zaslona. Dogodkovno gnan čist Swift in AppKit, brez skript s poizvedovanjem, Lue ali pomožnih binark, s temami, SDK-jem za vtičnike in CLI-jem, prek katerega vrstico berejo in upravljajo skripte. Tretji sorojenec paw in hop."
+      },
       "polycat": {
         "description": "Zaseben monorepo za trgovalnega bota. Začel se je kot Polyarb — vremenski bot za Polymarket z nadzorno ploščo v realnem času za trge, naročila, stanja in vremenske napovedi — nato pa se preoblikoval v polycat: med-platformnega arbitražnega bota za Kalshi ↔ Polymarket, ki cilja na 15-minutne BTC/ETH kripto trge, s pogonom v Rustu, Next.js nadzorno ploščo in TUI za pozicije, naročila in aktivnost v živo."
       },

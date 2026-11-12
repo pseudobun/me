@@ -15,6 +15,7 @@ import polycat from '@/project-screenshots/polycat.png';
 import repnet from '@/project-screenshots/repnet.png';
 import solo from '@/project-screenshots/solo.png';
 import swaylend from '@/project-screenshots/swaylend.png';
+import tip from '@/project-screenshots/tip.png';
 import tossinger from '@/project-screenshots/tossinger.png';
 
 export interface Personal {
@@ -115,6 +116,19 @@ export const PROJECTS: Project[] = [
     org: 'Personal',
     orgUrl: 'https://pseudobun.dev',
     tags: ['macOS', 'Swift', 'Window manager', 'Tiling', 'CLI'],
+  },
+  {
+    id: 'tip',
+    title: 'tip',
+    description:
+      'A fast, native menu bar for macOS built from rounded islands: paw workspaces, now playing, network, CPU, battery, markets and a clock along the top of every display. Event-driven pure Swift and AppKit, with no polling scripts, Lua or helper binaries, plus themes, a plugin SDK and a CLI to query and drive the bar. Third sibling of paw and hop.',
+    github: 'https://github.com/pseudobun/tip',
+    githubRepo: 'pseudobun/tip',
+    image: tip,
+    highlight: false,
+    org: 'Personal',
+    orgUrl: 'https://pseudobun.dev',
+    tags: ['macOS', 'Swift', 'AppKit', 'Menu bar', 'CLI'],
   },
   {
     id: 'polycat',

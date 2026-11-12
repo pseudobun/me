@@ -69,6 +69,9 @@
       "paw": {
         "description": "A tiling window manager for macOS with stacks you can see. bsp, columns, master and stack layouts, virtual workspaces that replace Spaces, per-display presets, key bindings and a status bar in one native Swift app, with no yabai, skhd or SIP changes. Stack indicators show every window in a stack, and a CLI exposes workspaces and windows as JSON for scripts and agents."
       },
+      "tip": {
+        "description": "A fast, native menu bar for macOS built from rounded islands: paw workspaces, now playing, network, CPU, battery, markets and a clock along the top of every display. Event-driven pure Swift and AppKit, with no polling scripts, Lua or helper binaries, plus themes, a plugin SDK and a CLI to query and drive the bar. Third sibling of paw and hop."
+      },
       "polycat": {
         "description": "A private trading bot monorepo. Started as Polyarb — a Polymarket weather bot with a realtime dashboard for markets, orders, balances, and weather overlays — then pivoted into polycat: a cross-platform Kalshi ↔ Polymarket arbitrage bot targeting 15-minute BTC/ETH crypto markets, with a Rust arb runtime, Next.js dashboard, and TUI for positions, orders, and live activity."
       },
