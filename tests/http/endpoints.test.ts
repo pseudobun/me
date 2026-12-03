@@ -519,10 +519,11 @@ describe('projects page payload', () => {
   it('stays under a payload ceiling', async () => {
     const html = await (await get('/en/projects/', { accept: BROWSER_ACCEPT })).text();
 
-    // 212 KB before the icon/image/srcSet/JSON-LD work, ~148 KB after. The
-    // remainder is 39 KB of Tailwind class attributes and the RSC payload for
-    // 15 interactive cards — structural, and not worth a redesign.
-    expect(html.length).toBeLessThan(155_000);
+    // ~70 KB of page shell plus ~5 KB per project card (Tailwind classes, icons
+    // and the card's RSC payload). Budget per card, so adding a project doesn't
+    // fail the test but a heavier card or shell does. 18 cards = 163 KB.
+    const cards = (html.match(/<img/g) ?? []).length;
+    expect(html.length).toBeLessThan(70_000 + 5_500 * cards);
   });
 
   it('still renders every project with its screenshot', async () => {
