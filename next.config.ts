@@ -18,13 +18,6 @@ const nextConfig = {
     // for a thumbnail in a 192px-tall box.
     deviceSizes: [640, 828, 1080, 1920],
     imageSizes: [256, 384],
-    remotePatterns: [
-      {
-        protocol: 'https',
-        hostname: 'chojcamcqydloijjypzf.supabase.co',
-        pathname: '/storage/v1/object/public/images/**',
-      },
-    ],
   },
 };
 
