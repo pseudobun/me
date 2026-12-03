@@ -158,8 +158,6 @@ export const PROJECTS: Project[] = [
     description:
       "Tossinger is a native iOS and macOS app that lets you quickly 'toss' content from anywhere - tweets, web pages, articles, links - into your personal collection to revisit and organize later on your preferred device.",
     appStore: 'https://apps.apple.com/si/app/tossinger/id6754607504',
-    github: 'https://github.com/pseudobun/tossinger',
-    githubRepo: 'pseudobun/tossinger',
     image: tossinger,
     highlight: false,
     org: 'Personal',
